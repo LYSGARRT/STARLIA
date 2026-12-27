@@ -1,3 +1,3 @@
 # STARLIA
 
-Updates für Embervault. Die Dateien holt sich das Spiel selbst.
+Updates für STARLIA. Die Dateien holt sich das Spiel selbst.
